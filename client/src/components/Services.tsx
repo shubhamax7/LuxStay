@@ -81,6 +81,11 @@ const Services = () => {
       icon: MapPin,
       title: 'Airport Transfer',
       description: 'Complimentary luxury transportation to/from airport'
+    },
+    {
+      icon: Clock,
+      title: 'Check-in / Check-out',
+      description: 'Check-in: 3:00 PM | Check-out: 12:00 PM | Early/Late requests available'
     }
   ];
 

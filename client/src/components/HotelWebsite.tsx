@@ -3,6 +3,7 @@ import { Toaster } from '@/components/ui/toaster';
 import Header from './Header';
 import Hero from './Hero';
 import About from './About';
+import AvailabilityChecker from './AvailabilityChecker';
 import RoomBooking from './RoomBooking';
 import Gallery from './Gallery';
 import Services from './Services';
@@ -34,6 +35,7 @@ const HotelWebsite = () => {
         <main>
           <Hero />
           <About />
+          <AvailabilityChecker />
           <RoomBooking onBookRoom={handleBookRoom} />
           <Gallery />
           <Services />

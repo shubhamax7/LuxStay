@@ -1,0 +1,47 @@
+Create a premium, modern hotel website using React for frontend, Express.js for backend, Tailwind CSS for styling, and Framer Motion for smooth animations when switching between sections (like sliding/scroll-triggered transitions).
+Core Features & Sections:
+Light/Dark Mode Toggle – modern theme switch with smooth animation.
+Hero Section (Landing Page) –
+Hotel name and luxury tagline.
+Background image/video of the hotel.
+Prominent “Book Now” button.
+About Section –
+A brief introduction about the hotel.
+Highlight ambience, comfort, and premium hospitality.
+Room Booking Section –
+Room types: Single Room, Dual Room, Suite, Deluxe.
+Pricing in INR (₹).
+Room features (e.g., AC, TV, Breakfast included).
+“Book Now” button for each room.
+Gallery Section –
+High-quality photos of rooms, ambient lighting, dining area, and hotel interiors.
+Smooth slider animations with Framer Motion.
+Services & Amenities Section –
+List of services with icons (Free WiFi, Parking, Room Service, Swimming Pool, Spa, Gym, Laundry, Restaurant).
+Dining/Restaurant Section (optional but premium) –
+Showcase in-house dining with food images.
+Mention cuisines offered.
+Testimonials/Reviews Section –
+Customer reviews with profile images.
+Star ratings.
+Events & Offers Section –
+Seasonal discounts or event packages (e.g., wedding packages, holiday offers).
+Nearby Attractions Section –
+List famous tourist spots near the hotel with photos and distances.
+Contact Section –
+Phone, email, and hotel address.
+Interactive Google Maps embed.
+Contact Form –
+Fields: Name, Email, Phone, Message.
+Backend with Express.js for form submission.
+Show success/error alert.
+Footer –
+Quick navigation links.
+Social media icons.
+Hotel address & copyright.
+Design & Technical Requirements:
+Use Tailwind CSS for a clean, premium look.
+Use Framer Motion for smooth animations (e.g., fade-in, slide-up, section transitions).
+Fully responsive for mobile, tablet, and desktop.
+SEO-friendly and fast loading.
+Express backend handles booking requests & contact form.
